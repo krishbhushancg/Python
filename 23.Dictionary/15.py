@@ -1,16 +1,13 @@
 data={'Sales': ['Asha', 'Ravi'], 'Tech': ['Mina', 'Ravi']}
 
+new={}
+for key,value in data.items():
+    for i in value:
+        if i not in new:
+            new[i]=[]
+        new[i].append(key)
 
+for key,value in sorted(new.items()):
+    print(f"{key}: {",".join(value)}")
 
-
-
-new = {}
-
-for dept in data:
-    for emp in data[dept]:
-        if emp not in new:
-            new[emp] = []
-        new[emp].append(dept)
-
-for emp in sorted(new):
-    print(emp + ": " + ", ".join(new[emp]))
+        
