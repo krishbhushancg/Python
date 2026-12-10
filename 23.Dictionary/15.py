@@ -10,4 +10,9 @@ for key,value in data.items():
 for key,value in sorted(new.items()):
     print(f"{key}: {",".join(value)}")
 
-        
+
+
+
+
+
+
