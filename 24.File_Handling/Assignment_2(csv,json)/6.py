@@ -17,14 +17,14 @@
 import csv
 
 total = 0
-count = 0
+
 with open('marks.csv', 'r', encoding='utf-8', newline='') as file:
     reader = csv.DictReader(file)
     for row in reader:
         marks = int(row['marks'])
         total += marks
-        count += 1
-    average=f"{(total/3):.2f}"
+    average=f"{(total/len(row)):.2f}"
+
     print("total:",total)
     print("average",average)
     
